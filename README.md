@@ -54,6 +54,14 @@ docs/DEMO.md        90-second demo script
 Requirements: Python 3.10+, Node 20+, Graftcode Gateway (`gg` / `gg.exe`) on
 `PATH`.
 
+Quick path, once dependencies are installed:
+
+```bash
+bash scripts/dev.sh     # engine, grafts, policy, console
+```
+
+Manual steps below if you want to see each stage.
+
 ```bash
 # 1. install the gateway (Windows)
 iwr https://grft.dev/get | iex
