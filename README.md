@@ -139,6 +139,7 @@ Claude Desktop needs the `mcp-remote` stdio bridge.
 ```bash
 python services/core/tests/test_core.py     # 11 tests
 python services/core/tests/smoke.py         # 25 s scenario, pilot error report
+bash scripts/health.sh                      # demo-day readiness (ports, MCP, tests)
 ```
 
 Covers geodesy, bearing intersection, association, bird/drone classification,
